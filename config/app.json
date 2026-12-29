@@ -1,6 +1,13 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Kamera",
+  "packageName": "com.web2apk.kamerac2fs",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "camera",
+    "video",
+    "audio",
+    "location",
+    "file_manager",
+    "wake_lock"
+  ]
 }
